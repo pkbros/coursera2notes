@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Coursera Downloadable Finder",
+  "version": "0.1.0",
+  "description": "Minimal prototype: scans Coursera pages for obvious downloadable links.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.coursera.org/*"],
+      "js": ["src/content/finder.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
